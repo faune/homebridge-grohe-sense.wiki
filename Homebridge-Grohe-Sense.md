@@ -2,7 +2,7 @@ Welcome to the homebridge-grohe-sense wiki!
 
 # Troubleshooting
 
-Try the following steps if this does not work as expected
+Try the following steps if the plugin does not work as expected
 
 ## Remove cached accessories
 
