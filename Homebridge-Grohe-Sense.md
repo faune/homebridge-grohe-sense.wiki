@@ -19,6 +19,7 @@ Remove all Sense related accessories, and restart Homebridge for effects to take
 Interesting data can be displayed in the debug log, but this must be explicitly enabled:
 
 `(...) -> Plugin Settings -> Advanced -> Enable SHTF mode`
+
 `(...) -> Homebridge Settings -> Homebridge debug mode`
 
 SHTF mode capture even more data in raw format from the Ondus API, so this is very appreciated for debugging purpose. Restart Homebridge for effects to take place. If you would want to open an Issue, a dump of the relevant log section with the error helps pinpoint the problem.
