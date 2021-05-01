@@ -14,10 +14,11 @@ Fixing this is relatively straight forward: From the Homebridge UI try and remov
 
 Remove all Sense related accessories, and restart Homebridge for effects to take place. Dont worry, your sensor data will be re-created upon next reboot but you may need to re-assigned the Sense devices to their respective rooms in the Home app.
 
-## Enable debug
+## Enable debug and SHTF mode
 
 Interesting data can be displayed in the debug log, but this must be explicitly enabled:
 
+`(...) -> Plugin Settings -> Advanced -> Enable SHTF mode`
 `(...) -> Homebridge Settings -> Homebridge debug mode`
 
-Restart Homebridge for effects to take place. If you would want to open an Issue, a dump of the relevant log section with the error helps pinpoint the problem.
+SHTF mode capture even more data in raw format from the Ondus API, so this is very appreciated for debugging purpose. Restart Homebridge for effects to take place. If you would want to open an Issue, a dump of the relevant log section with the error helps pinpoint the problem.
